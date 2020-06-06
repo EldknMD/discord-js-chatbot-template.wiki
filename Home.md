@@ -1,2 +1,4 @@
-Welcome to the discord-js-chatbot-template wiki!
-under construction ^^
+# Welcome to the discord-js-chatbot-template wiki!
+
+## This is the Main index.
+
